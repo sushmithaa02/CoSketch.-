@@ -108,12 +108,12 @@ database for CoSketch having below 3 documents and its respective structure ment
 	"_id": {
 		"$oid": "661be3fab29b01e73b199d14"
 	},
-	"email": "veet2@gmail.com",
-	"username": "veet2124",
+	"email": "sush2@gmail.com",
+	"username": "sush2124",
 	"password": "$2b$12$lNXnUpFuIyR42ZyxlQj9NOHqAGVMjlAE3gNjcqTQGwGLEdZYTVUk.",
-	"firstName": "Veet",
+	"firstName": "sush",
 	"role": "ADMIN",
-	"lastName": "Moradiya",
+	"lastName": "kl",
 	"createdAt": {
 		"$date": {
 			"$numberLong": "1713103843726"
@@ -253,5 +253,3 @@ database for CoSketch having below 3 documents and its respective structure ment
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
-## Video
-[Watch demo on youtube](https://youtu.be/TMMNbH83FuU?si=RDMJBNZJJpEZYxYp)
