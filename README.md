@@ -199,18 +199,6 @@ database for CoSketch having below 3 documents and its respective structure ment
 #### Delete board confirmation
 ![Delete board confirmation](/screenshots/delete_board_confirm.png)
 
-#### Create New Board Default
-![Create New Board Default](/screenshots/create_new_board_unfilled.png)
-
-#### Create New Board Filled
-![Create New Board Filled](/screenshots/create_new_board_filled.png)
-<p align="right">(<a href="#top">back to top</a>)</p>
-
-
-### Profile
-![Profile](/screenshots/profile_page.png)
-
-<p align="right">(<a href="#top">back to top</a>)</p>
 
 ### Navbar
 ![Navbar](/screenshots/navbar_opened.png)
@@ -232,11 +220,6 @@ database for CoSketch having below 3 documents and its respective structure ment
 
 #### Logout Confirm Dialog
 ![Logout confirm dialog](/screenshots/logout_confirm_dialog.png)
-
-<p align="right">(<a href="#top">back to top</a>)</p>
-
-#### Swagger UI
-![Swagger UI](/screenshots/swagger_doc_ss.png)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
